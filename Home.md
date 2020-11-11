@@ -66,3 +66,10 @@ Actions:
 - Unmark an item as bought
 - Archive bought items (automatically after 24h)
 - Search the most-used items in archives based on a text field
+
+## Settings specifications
+
+Available settings:
+- Default period for ShoppingList generation (from Agenda)
+  - Next week (Mon. to Sun.)
+  - Next 7 days 

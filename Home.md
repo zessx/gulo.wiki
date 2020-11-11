@@ -1,6 +1,4 @@
-## Features specifications
-
-### Recipes
+## Recipes specifications
 
 Recipe fields:
 - Title (*)
@@ -31,7 +29,7 @@ Actions:
 - Delete a step
 - Reorder steps
 
-### Agenda
+## Agenda specifications
 
 Planning fields:
 - Date
@@ -46,4 +44,4 @@ Actions:
 - Display the current week agenda
 - Display other weeks agendas
 
-### Shopping lists
+## Shopping lists specifications

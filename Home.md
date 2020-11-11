@@ -1,3 +1,7 @@
+## Global specifications
+
+- Only authenticated users can access the webapp
+
 ## Recipes specifications
 
 Recipe fields:

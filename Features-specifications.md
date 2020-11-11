@@ -1,6 +1,4 @@
-# Features specifications
-
-## Recipes
+# Recipes
 
 Recipe fields:
 - Title (*)
@@ -15,7 +13,7 @@ Recipe fields:
 - Steps
 
 Actions:
-- Add a recipe
+- Create a recipe
 - Edit a recipe
 - Delete a recipe
 - Search by title, ingredient or step
@@ -31,6 +29,19 @@ Actions:
 - Delete a step
 - Reorder steps
 
-## Menus
+# Agenda
 
-## Shopping lists
+Planning fields:
+- Date
+- Slot
+- Recipe
+
+Actions:
+- Add a recipe to a slot (from the Agenda)
+- Add a recipe to a slot (from the Recipe detail)
+- Delete a planning
+- Move a planning
+- Display the current week agenda
+- Display other weeks agendas
+
+# Shopping lists

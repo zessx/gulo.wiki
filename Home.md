@@ -44,4 +44,25 @@ Actions:
 - Display the current week agenda
 - Display other weeks agendas
 
-## Shopping lists specifications
+## ShoppingList specifications
+
+ShoppingList fields:
+- Items 
+  - Name (*)
+  - Quantity
+  - Unit
+  - Added date
+  - Bought date
+  - Archived date
+
+Actions:
+- Manually add an item
+- Generates and add item based on a Recipe
+- Generates and add item based on the Agenda (and a date range)
+- Delete an item 
+- Change an item quantity (can be blanked)
+- Change an item unit (can be blanked)
+- Mark an item as bought
+- Unmark an item as bought
+- Archive bought items (automatically after 24h)
+- Search the most-used items in archives based on a text field

@@ -7,6 +7,7 @@
 Recipe fields:
 - Title (*)
 - Picture
+- Meal Type
 - Tags
 - Timing
 - Portions

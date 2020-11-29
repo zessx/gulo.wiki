@@ -7,15 +7,18 @@
 Recipe fields:
 - Title (*)
 - Picture
-- Meal Type
+- Meal Type (*)
 - Tags
 - Timing
 - Portions
 - Ingredients 
   - Name (*)
   - Quantity
-  - Unit
+  - Unit 
 - Steps
+  - Text (*)
+  - Order
+- Views
 
 Actions:
 - Create a recipe
@@ -23,12 +26,14 @@ Actions:
 - Delete a recipe
 - Search by title, ingredient or step
 - Search by tag
-- Search by timing
+- Order results by timing
+- Order results by title
+- Order results by date
+- Order results by popularity
 - Upload a picture
 - Add an ingredient
 - Edit an ingredient
 - Delete an ingredient
-- Reorder ingredients
 - Add a step
 - Edit a step
 - Delete a step

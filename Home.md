@@ -33,6 +33,7 @@ Actions:
 - Edit a step
 - Delete a step
 - Reorder steps
+- Search tags by name
 
 ## Agenda specifications
 
